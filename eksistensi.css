@@ -1,0 +1,90 @@
+/* Umum */
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    transition: all 0.3s ease;
+}
+.navbar .nav-link {
+    color: #f1f5f9 !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.navbar .nav-link:hover {
+    color: #0ea5a4 !important;
+}
+.navbar .nav-link.active {
+    color: #0ea5a4 !important;
+    font-weight: bold;
+}
+.navbar-brand {
+    color: #0ea5a4 !important;
+}
+
+/* Konten */
+.content-section {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 20px auto 30px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    max-width: 900px;
+}
+
+h2 {
+    color: #0ea5a4;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin-top: 20px;
+    color: #1e293b;
+}
+
+p, ul, ol {
+    color: #334155;
+    font-size: 16px;
+}
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+ul li, ol li {
+    margin-bottom: 8px;
+}
+
+/* Tombol Back */
+.btn-back {
+    background-color: #0f172a;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+.btn-back:hover {
+    background-color: #0ea5a4;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background-color: #9ae2ff; 
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 15px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+footer p {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}

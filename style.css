@@ -1,0 +1,70 @@
+/* Umum */
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    transition: all 0.3s ease;
+}
+.navbar .nav-link {
+    color: #f1f5f9 !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.navbar .nav-link:hover {
+    color: #0ea5a4 !important;
+}
+.navbar-brand {
+    color: #0ea5a4 !important;
+}
+
+/* Konten */
+.content-section {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #0ea5a4;
+    margin-bottom: 15px;
+}
+
+h4 {
+    margin-top: 20px;
+    color: #1e293b;
+}
+
+p, ul {
+    color: #334155;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+footer {
+    background-color: #9ae2ff; /* warna biru lembut seperti Bootstrap */
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 15px;
+    position: fixed; /* biar nempel di bawah */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
